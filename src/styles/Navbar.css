@@ -1,0 +1,34 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+    background:#f8e8ff;
+}
+
+.logo h2{
+    color:#6a05b2;
+    font-style: italic;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:30px;
+}
+
+.nav-links li{
+    cursor:pointer;
+    font-weight:bold;
+    font-variant: inherit;
+}
+
+.nav-links li:hover{
+    color:#6a0dad;
+}

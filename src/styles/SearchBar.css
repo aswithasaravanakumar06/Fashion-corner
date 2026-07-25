@@ -1,0 +1,14 @@
+.search{
+    display:flex;
+    justify-content:center;
+    margin:30px;
+}
+
+.search input{
+    width:350px;
+    padding:12px;
+    font-size:18px;
+    border-radius:8px;
+    border:2px solid #6a0dad;
+    outline:none;
+}

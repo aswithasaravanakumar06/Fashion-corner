@@ -1,0 +1,32 @@
+.hero{
+    text-align:center;
+    padding:100px 20px;
+    background:#fff6fc;
+}
+
+.hero h1{
+    font-size:50px;
+    color:#6a0dad;
+}
+
+.hero p{
+    margin-top:20px;
+    font-size:20px;
+}
+
+.hero button{
+    margin-top:30px;
+    padding:15px 35px;
+    border:none;
+    border-radius:8px;
+    background:#6a0dad;
+    color:white;
+    cursor:pointer;
+    font-size:18px;
+}
+.font-style{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: medium;
+    font-style: italic;
+    text-align: center;
+}

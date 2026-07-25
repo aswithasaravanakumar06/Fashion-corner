@@ -1,0 +1,13 @@
+import { useParams } from "react-router-dom";
+function ProductDetails() {
+      const { id } = useParams();
+  return (
+    <div>
+      <h1>Product Details</h1>
+      <p>Product information will appear here.</p>
+    <h2>Product ID : {id}</h2>
+    </div>
+  );
+}
+
+export default ProductDetails;
